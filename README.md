@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hola soy una estudiante de bachiller especializado en desarrollo de software
+Hola soy una estudiante de bachiller especializado en desarrollo de software, me gusta el crochet y los animales
 
 
 ## 🌐 Socials:
